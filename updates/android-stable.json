@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "packageName": "dev.openmate.tv.debug",
-  "versionCode": 46,
-  "versionName": "0.27.4",
+  "versionCode": 50,
+  "versionName": "0.28.2",
   "minSdk": 24,
-  "apkUrl": "https://github.com/nikeusjohnson/lostar-releases/releases/download/android-v0.27.4/LOSTAR-0.27.4-universal.apk",
-  "bytes": 77981412,
-  "sha256": "b394ee8b0acb6cfaa4016c6c9141fc9c6de68446b3773d74e0af49a084487ce2",
+  "apkUrl": "https://github.com/nikeusjohnson/lostar-releases/releases/download/android-v0.28.2/LOSTAR-0.28.2-universal.apk",
+  "bytes": 8912674,
+  "sha256": "1b3409fa27c734b934c57c72c3ef700c393104596c7a399060481945464254ae",
   "certificateSha256": "e34466199b80ac6202b8322899cf6a6892d98f6a468b769dfe8212801b8986e7",
-  "notes": "LOSTAR 0.27.4 adds a clear Home update prompt with Review update, Later and Skip this version. Automatic checks run at most hourly while Home is visible; the optional six-hour background check remains available. Updates never install automatically or interrupt active playback.\n\nCompact-phone Home headers keep the LOSTAR name readable, and updater spacing now follows screen density. Update and notification settings remain scrollable on smaller displays.\n\nPrepared opt-in Firebase (Google Android) and Amazon Device Messaging (Fire OS) integrations, with a safe release sender and account setup guide. IMPORTANT: this release has no Firebase/Amazon push project configured. Instant closed-app alerts are not active yet; the app clearly shows that status. Existing manual and periodic update checks still work. A future configured build and physical-device delivery tests are required before enabling push.\n\nAmazon remains a separate Appstore-managed edition, with no APK downloader or Google messaging SDK. No streaming content or provider credentials are included. Install over your existing direct app to keep playlists and settings; do not uninstall first.\n"
+  "notes": "LOSTAR now plays live TV, films and series with the open-source AndroidX Media3 ExoPlayer. Rapid channel changes skip intermediate streams once you settle on a channel. Playback still depends on your connection, provider and device codecs.\n\nHome and episode lists fit smaller screens. On TV, the highlighted episode stays in view. Moving to the next season updates the episode number and takes you back to the right episode when you leave the player. Short clips now show seconds.\n\nVLC is optional and installed separately. Choose Play in VLC for an individual item. Only confirm if you trust VLC with the stream address, which may contain your provider login. No VLC libraries are bundled. You can read the open-source notices in Settings \u2192 About & support.\n\nTested with a synthetic playlist on Android 14 emulators using touch and TV remote controls. Physical devices and live provider accounts were not tested.\n"
 }
